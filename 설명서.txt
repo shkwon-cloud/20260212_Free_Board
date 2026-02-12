@@ -1,0 +1,3 @@
+MySQL Workbench 실행
+backend 디렉토리에서 python main.py 실행
+frontend 디렉토리에서 npm run dev 실행

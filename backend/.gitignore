@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Secrets
+.env
+
+# FastAPI / Uvicorn
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases
+*.sqlite3
